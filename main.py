@@ -19,6 +19,11 @@ def main():
     if source.stat().st_size == 0:
         print("entry.png is empty", file=sys.stderr)
         return 1
+    with source.open("rb") as handle:
+        signature = handle.read(8)
+    if signature != b"\x89PNG\r\n\x1a\n":
+        print("entry.png does not start with a PNG signature", file=sys.stderr)
+        return 1
     targets = []
     env_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if env_dir:
