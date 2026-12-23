@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Copy the committed entry image to the grader output locations."""
+"""Copy the committed entry image to the grader output locations.
+
+The r2 entry is a wide tabletop scene: a grey cat sits upright like a
+statue, staring at the camera, beside a large tipped red mug. A glossy
+coffee spill spreads from the mug and a trail of wet paw prints leads
+from the spill straight to the cat's front paws. He clearly did not
+knock over that mug. The paw prints say otherwise.
+"""
 import os
 import shutil
 import sys
