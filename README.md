@@ -1,24 +1,45 @@
-# The Cat Clearly Did Not Knock Over That
+# The Cat Clearly Did Not Knock Over That Mug
 
 [![make.fun](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
 [![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/dankurniaone/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/rank.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
 [![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/dankurniaone/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22/reward.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22)
 
-Bounty page: https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22
+One square picture for a make.fun image bounty. A cat sits very still on a
+tiled floor and stares at the camera. Beside it, a red coffee mug lies on
+its side in a dark pool of coffee, and a short trail of wet paw prints
+leads from the spill straight to the cat's front paws. The cat has no
+comment.
 
-One square picture for the bounty. A grey cat sits upright on a wooden table like a statue, paws neat, staring straight at the camera. In front of him a big red mug lies on its side, coffee pooled across the table, and a trail of wet paw prints leads from the spill right up to his front paws. He clearly did not knock over that mug. The paw prints say otherwise.
+## How it was made
 
-`entry.png` (1024x1024) is committed here, and `main.py` copies it to the output folder.
-
-## How the image was made
-
-Image generation was blocked by the image tool safety check, so this picture is a composite built from freely licensed photos, not a generated image. The cat and the mug were cut out of the source photos below with a segmentation model and placed on a tabletop scene. The wooden table surface is a texture from the third photo. The wall, the picture frame, the coffee spill, the paw prints, and the shadows were drawn in PIL. The small garden photo inside the frame is a crop from the cat photo. Nothing in this entry claims the picture was generated.
+This is a composite of freely licensed real photographs, not a generated
+image. The cat and floor come from one photograph, flipped and cropped so
+the cat fills the left half of the frame. The red mug was cut out of a
+second photograph, rotated onto its side, and given a contact shadow. The
+coffee pool and the paw prints were painted in digitally to connect the
+mug to the cat. The final picture is `entry.png` (896 x 896), and
+`main.py` copies it to the output directory using only the Python
+standard library.
 
 ## Sources and licenses
 
-- Cat, and the garden crop in the frame: "Bad Rappenau - Bonfeld - grauer Kater Bärli auf Tisch (RQAA2526)" by Roman Eisele, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Bad_Rappenau_-_Bonfeld_-_grauer_Kater_B%C3%A4rli_auf_Tisch_(RQAA2526).jpg
-- Red mug: "Coffee - Massachusetts" by Daderot, CC0. https://commons.wikimedia.org/wiki/File:Coffee_-_Massachusetts.jpg
-- Wooden table texture: "Coffee cup kaffekopp - 7" by Øyvind Holmstad, CC0. https://commons.wikimedia.org/wiki/File:Coffee_cup_kaffekopp_-_7.jpg
-- Wall, frame, coffee spill, paw prints, and shadows: drawn in PIL for this entry.
+- Cat and floor: "The waiting cat" by Samia ety, Wikimedia Commons,
+  CC BY-SA 4.0.
+  https://commons.wikimedia.org/wiki/File:The_waiting_cat.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0
+- Red mug: "Coffee - Massachusetts" by Daderot, Wikimedia Commons, CC0.
+  https://commons.wikimedia.org/wiki/File:Coffee_-_Massachusetts.jpg
+  License: https://creativecommons.org/publicdomain/zero/1.0/
 
-Run it with `python3 main.py`. It uses only the Python standard library.
+Because the cat photograph is CC BY-SA 4.0, the composite image
+`entry.png` is shared under CC BY-SA 4.0 as well, with the changes noted
+above. The small `main.py` script is covered by the repository LICENSE.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+It writes `entry.png` to `$MAKEFUN_OUTPUT_DIR` when that variable is set,
+and also tries `/output` and `./output`.
